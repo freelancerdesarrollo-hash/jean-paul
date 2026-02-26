@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Resultado Longevix</title>
+    <style>
+        /* Reset de estilos */
+        body { margin: 0; padding: 0; background-color: #f4f4f4; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+        table { border-collapse: collapse; }
+        .wrapper { width: 100%; table-layout: fixed; background-color: #f4f4f4; padding-top: 40px; padding-bottom: 40px; }
+        .main { background-color: #ffffff; margin: 0 auto; width: 100%; max-width: 600px; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        .content { padding: 40px; }
+        .footer { padding: 20px; text-align: center; font-size: 12px; color: #999999; }
+        
+        @media screen and (max-width: 600px) {
+            .content { padding: 25px !important; }
+            h1 { font-size: 24px !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <table class="main" align="center" cellpadding="0" cellspacing="0" role="presentation">
+            <tr>
+                <td style="background-color: #1a1c3f; padding: 20px; text-align: center;">
+                    <span style="color: #ffffff; font-size: 18px; font-weight: 700; letter-spacing: 2px;">LONGEVIX™</span>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="content">
+                    
+                    <h1 style="margin:0 0 10px; color:#1a1c3f; font-size:28px; line-height:1.2; font-weight: 700;">
+                        {{first_name}}, tu Prioridad #1 es: <span style="color: #0065ff;">{{priority_1}}</span>
+                    </h1>
+
+                    <p style="margin:0 0 14px; font-size:16px; line-height:1.6; color:#111111;">
+                        Evaluamos con rigor tus 4 áreas (sueño, estrés/mente, nutrición y movimiento). Para ganar tracción real, <strong>no se arregla todo a la vez</strong>: se empieza por lo que más destraba al sistema.
+                    </p>
+
+                    <div style="background:#f6f8ff; border:1px solid #e6e9ff; border-radius:14px; padding:20px; margin:24px 0;">
+                        <p style="margin:0 0 8px; font-size:12px; line-height:1.6; color:#666666; text-transform:uppercase; letter-spacing:.08em; font-weight: 700;">
+                            Lectura rápida (1 minuto)
+                        </p>
+                        <p style="margin:0; font-size:16px; line-height:1.6; color:#111111;">
+                            <strong>Prioridad #1:</strong> {{priority_1}}<br>
+                            <span style="color:#444444;">{{one_liner_reason}}</span>
+                        </p>
+                    </div>
+
+                    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                        <tr>
+                            <td align="center" style="padding: 10px 0 5px 0;">
+                                <a href="{{calendly_link}}" target="_blank"
+                                   style="background-color:#00dc97; color:#1a1c3f; text-decoration:none;
+                                          padding:16px 30px; border-radius:50px; display:inline-block;
+                                          font-weight:700; font-size:16px; border: 1px solid #00c486;">
+                                    Agendar Sesión de Claridad (20 min)
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="center">
+                                <p style="margin:10px 0 18px; font-size:13px; line-height:1.6; color:#666666; max-width: 400px;">
+                                    En la sesión aterrizamos tu prioridad #1 y definimos un primer plan realista para tu contexto.
+                                </p>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <div style="border:1px solid #e8e8ef; border-radius:14px; padding:18px; margin:20px 0; background:#ffffff; text-align: center;">
+                        <p style="margin:0 0 10px; font-size:16px; line-height:1.6; color:#111111;">
+                            Tu informe completo está disponible aquí:
+                        </p>
+                        <p style="margin:0;">
+                            <a href="{{pdf_link}}" style="color:#0065ff; text-decoration:underline; font-weight:600; font-size: 15px;">
+                                Ver/descargar informe Longevix™ (PDF)
+                            </a>
+                        </p>
+                    </div>
+
+                    <p style="margin:25px 0 0; font-size:13px; line-height:1.6; color:#666666; border-top: 1px solid #eeeeee; padding-top: 20px;">
+                        Si vemos que en este momento necesitas otro tipo de soporte (o un camino clínico), te lo diremos directo y te orientaremos.
+                    </p>
+
+                    <p style="margin:25px 0 0; font-size:15px; line-height: 1.5; color:#111111;">
+                        Un abrazo,<br>
+                        <strong>Jean Paul</strong>
+                    </p>
+
+                </td>
+            </tr>
+        </table>
+
+        <div class="footer">
+            <p style="margin: 5px 0;">Longevix Performance Systems</p>
+            <p style="margin: 5px 0;">System Status: Online</p>
+        </div>
+    </div>
+
+</body>
+</html>
